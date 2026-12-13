@@ -10,8 +10,6 @@ Muse can say a task is set when it is not. Muse can let storage fill until you c
 
 Dec 12, 2026: app storage full blocked Git-FED. Muse gave wrong math, extra answers, wrong storage answers.
 
-![Real scheduled task card](assets/scheduled-task-card.png)
-
 ![Icon](assets/icon.png)
 
 Rules: see the card and click it or it is not set. Check storage every 6 hours. Double check before deleting.
